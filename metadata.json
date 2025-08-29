@@ -1,0 +1,5 @@
+{
+  "name": "EchoLearn AI: English Tutor",
+  "description": "An AI-powered web application designed to help users learn and practice English through vocabulary building, conversation practice, grammar checking, and pronunciation assistance, all powered by the Gemini API.",
+  "requestFramePermissions": []
+}
